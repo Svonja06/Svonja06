@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">dusan@latitude</title>
+  <desc id="desc">EndeavourOS on a Dell Latitude 5590 in Milan. Homelab and automation, Python, TypeScript, and shell. Economics at Cattolica.</desc>
+  <rect x="0.5" y="0.5" width="719" height="299" rx="16" fill="#1a1b26" stroke="#24283b"/>
+  <circle cx="28" cy="28" r="6.5" fill="#f7768e"/>
+  <circle cx="50" cy="28" r="6.5" fill="#e0af68"/>
+  <circle cx="72" cy="28" r="6.5" fill="#9ece6a">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="96" y="33" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">dusan@latitude</text>
+  <line x1="20" y1="50" x2="700" y2="50" stroke="#24283b"/>
+  <rect x="20" y="70" width="3" height="160" rx="1.5" fill="#7dcfff"/>
+  <text x="40" y="92" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">os</text>
+  <text x="188" y="92" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">EndeavourOS</text>
+  <text x="40" y="120" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">host</text>
+  <text x="188" y="120" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">Dell Latitude 5590</text>
+  <text x="40" y="148" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">location</text>
+  <text x="188" y="148" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">Milan, Italy</text>
+  <text x="40" y="176" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">focus</text>
+  <text x="188" y="176" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">homelab, automation</text>
+  <text x="40" y="204" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">stack</text>
+  <text x="188" y="204" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">Python, TypeScript, shell</text>
+  <text x="40" y="232" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">study</text>
+  <text x="188" y="232" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">Economics, Cattolica</text>
+  <text x="40" y="270" fill="#bb9af7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">&gt;</text>
+  <rect x="58" y="256" width="10" height="16" rx="1" fill="#7dcfff">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+</svg>
