@@ -84,11 +84,7 @@
 
 <div align="center">
   <h3>Off the keyboard</h3>
-  <p>
-    Competitive Valorant, Omen main.<br>
-    Formula 1, WRC, and GT3. A Yamaha on an A2 license.<br>
-    Road running, the gym, and cooking.
-  </p>
+
 </div>
 
 <br>
